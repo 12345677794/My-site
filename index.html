@@ -3,21 +3,208 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Cali Creaming Shop</title>
+<title>CALI CREAMING</title>
 <style>
-body{background:#101010;color:white;font-family:Arial,sans-serif;text-align:center;padding:25px}
-h1{color:#d9b77c}
-.card{background:#222;padding:20px;margin:15px 0;border-radius:15px}
-button{background:#d9b77c;border:0;padding:14px;border-radius:10px;font-weight:bold}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+ margin:0;
+ background:#101810;
+ color:#f5f0e5;
+ font-family:Arial,sans-serif;
+}
+header{
+ text-align:center;
+ padding:38px 15px;
+ background:#17251a;
+ border-bottom:1px solid #9c8050;
+}
+.logo{
+ color:#d9bd80;
+ font-size:34px;
+ font-weight:bold;
+ letter-spacing:4px;
+}
+.subtitle{
+ color:#c8b78f;
+ letter-spacing:5px;
+ font-size:11px;
+ margin-top:10px;
+}
+nav{
+ display:flex;
+ justify-content:center;
+ flex-wrap:wrap;
+ gap:25px;
+ padding:19px 10px;
+ background:#1b2b20;
+}
+nav a{
+ color:#d9bd80;
+ text-decoration:none;
+ font-size:13px;
+ letter-spacing:1px;
+}
+.hero{
+ text-align:center;
+ padding:65px 20px;
+ background:linear-gradient(140deg,#263d2b,#101810);
+}
+.hero h1{
+ color:#d9bd80;
+ font-size:32px;
+ letter-spacing:3px;
+}
+.hero p{
+ color:#c8c8bd;
+ line-height:1.7;
+}
+.section{
+ max-width:1050px;
+ margin:auto;
+ padding:40px 18px;
+}
+.section-title{
+ text-align:center;
+ color:#d9bd80;
+ letter-spacing:3px;
+ font-size:23px;
+ margin-bottom:30px;
+}
+.grid{
+ display:grid;
+ grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+ gap:20px;
+}
+.card{
+ background:#1c2a20;
+ border:1px solid #665638;
+ border-radius:12px;
+ overflow:hidden;
+ transition:.2s;
+}
+.card img{
+ width:100%;
+ height:210px;
+ object-fit:cover;
+ display:block;
+}
+.card-content{
+ padding:20px;
+ text-align:center;
+}
+.card h3{
+ color:#d9bd80;
+ letter-spacing:2px;
+ font-size:19px;
+}
+.card p{
+ color:#c5c5b9;
+ font-size:13px;
+ line-height:1.6;
+}
+.subcategories{
+ display:flex;
+ flex-wrap:wrap;
+ justify-content:center;
+ gap:9px;
+ margin-top:15px;
+}
+.subcategories span{
+ border:1px solid #9c8050;
+ border-radius:20px;
+ padding:9px 15px;
+ color:#e0cca0;
+ font-size:12px;
+}
+footer{
+ text-align:center;
+ background:#17251a;
+ padding:35px 15px;
+ color:#aaa;
+ border-top:1px solid #665638;
+ font-size:12px;
+}
 </style>
 </head>
 <body>
-<h1>CALI CREAMING</h1>
-<p>OFFICIAL SHOP</p>
-<div class="card">
-<h2>Il nostro shop</h2>
-<p>Benvenuto nel Cali Creaming Shop.</p>
-<p>Il nostro catalogo arriverà presto.</p>
-</div>
+
+<header>
+ <div class="logo">CALI CREAMING</div>
+ <div class="subtitle">PREMIUM COLLECTION</div>
+</header>
+
+<nav>
+ <a href="#home">HOME</a>
+ <a href="#weed">WEED</a>
+ <a href="#cali">CALI WEED</a>
+ <a href="#hash">HASH</a>
+ <a href="#extracts">EXTRACTS</a>
+</nav>
+
+<section class="hero" id="home">
+ <h1>WELCOME TO CALI CREAMING</h1>
+ <p>Premium Collection<br>Quality • Selection • Identity</p>
+</section>
+
+<section class="section">
+ <h2 class="section-title">OUR COLLECTION</h2>
+
+ <div class="grid">
+
+  <article class="card" id="weed">
+   <img src="https://s3-us-west-1.amazonaws.com/hopegrown/blog-images/_blogPrimary/trichomes-upclose-terpenes-cannabis-flower-hopegrown.jpeg"
+   alt="Botanical macro photography">
+   <div class="card-content">
+    <h3>WEED</h3>
+    <p>Botanical collection</p>
+   </div>
+  </article>
+
+  <article class="card" id="cali">
+   <img src="https://puresunfarms.com/app/uploads/2026/06/Baked-Animal-ccr-MACRO-5175-1800x1715.jpg"
+   alt="Botanical flower macro">
+   <div class="card-content">
+    <h3>CALI WEED</h3>
+    <p>California collection</p>
+   </div>
+  </article>
+
+  <article class="card" id="hash">
+   <img src="https://www.hanfify.de/cdn/shop/files/cannabis_hasch.webp?v=1741623733&width=700"
+   alt="Resin macro photography">
+   <div class="card-content">
+    <h3>HASH</h3>
+    <p>Collection categories</p>
+    <div class="subcategories">
+     <span>FROZEN</span>
+     <span>STATIC</span>
+     <span>DRY</span>
+    </div>
+   </div>
+  </article>
+
+  <article class="card" id="extracts">
+   <img src="https://www.wojoco.com/app/uploads/2023/01/WOJO-TheJuiceMan-MACRO.jpg"
+   alt="Amber botanical extract macro">
+   <div class="card-content">
+    <h3>EXTRACTS</h3>
+    <div class="subcategories">
+     <span>LIVE ROSIN</span>
+    </div>
+   </div>
+  </article>
+
+ </div>
+</section>
+
+<footer>
+ <h3 style="color:#d9bd80;letter-spacing:3px">
+ CALI CREAMING
+ </h3>
+ <p>PREMIUM COLLECTION</p>
+ <p>© 2026 CALI CREAMING</p>
+</footer>
+
 </body>
 </html>
