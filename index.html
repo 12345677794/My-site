@@ -1,39 +1,67 @@
-<article class="card">
-  <img
-    src="https://s3-us-west-1.amazonaws.com/hopegrown/blog-images/_blogPrimary/trichomes-upclose-terpenes-cannabis-flower-hopegrown.jpeg"
-    alt="Flower macro photography">
-  <div class="card-content">
-    <h3>WEED</h3>
-    <p>Flower collection</p>
-  </div>
-</article>
+<style>
+* {
+  box-sizing: border-box;
+}
 
-<article class="card">
-  <img
-    src="https://commons.wikimedia.org/wiki/Special:FilePath/Cannabis_macro.JPG?width=1000"
-    alt="Botanical macro photography">
-  <div class="card-content">
-    <h3>CALI WEED</h3>
-    <p>Premium flower collection</p>
-  </div>
-</article>
+body {
+  margin: 0;
+  padding: 28px 16px 45px;
+  background: #101810;
+  color: #f5f0e5;
+  font-family: Arial, sans-serif;
+}
 
-<article class="card">
-  <img
-    src="https://commons.wikimedia.org/wiki/Special:FilePath/Haschich_Macrophoto.jpg?width=1000"
-    alt="Hash macro photography">
-  <div class="card-content">
-    <h3>HASH</h3>
-    <p>Frozen · Static · Dry</p>
-  </div>
-</article>
+article.card {
+  width: 100%;
+  max-width: 520px;
+  margin: 0 auto 24px;
+  overflow: hidden;
+  background: #17251a;
+  border: 1px solid #9c8050;
+  border-radius: 16px;
+  box-shadow: 0 8px 24px rgba(0,0,0,.35);
+}
 
-<article class="card">
-  <img
-    src="https://www.wojoco.com/app/uploads/2023/01/WOJO-TheJuiceMan-MACRO.jpg"
-    alt="Extract macro photography">
-  <div class="card-content">
-    <h3>EXTRACTS</h3>
-    <p>Live Rosin</p>
-  </div>
-</article>
+article.card img {
+  display: block;
+  width: 100%;
+  height: 210px;
+  object-fit: cover;
+  object-position: center;
+}
+
+.card-content {
+  padding: 17px 18px 20px;
+  text-align: center;
+}
+
+.card-content h3 {
+  margin: 0 0 9px;
+  color: #d9bd80;
+  font-size: 23px;
+  letter-spacing: 2px;
+  font-weight: 700;
+}
+
+.card-content p {
+  margin: 0;
+  color: #e4dccb;
+  font-size: 14px;
+  line-height: 1.6;
+  letter-spacing: .5px;
+}
+
+@media (max-width: 400px) {
+  body {
+    padding: 18px 12px;
+  }
+
+  article.card img {
+    height: 175px;
+  }
+
+  .card-content h3 {
+    font-size: 21px;
+  }
+}
+</style>
