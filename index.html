@@ -1,3 +1,11 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#101810">
+<title>Cali Creaming</title>
+
 <style>
 * {
   box-sizing: border-box;
@@ -5,63 +13,154 @@
 
 body {
   margin: 0;
-  padding: 28px 16px 45px;
   background: #101810;
   color: #f5f0e5;
   font-family: Arial, sans-serif;
 }
 
-article.card {
+header {
+  text-align: center;
+  padding: 38px 16px 30px;
+  background: #17251a;
+  border-bottom: 1px solid #9c8050;
+}
+
+header h1 {
+  margin: 0;
+  color: #d9bd80;
+  font-size: 32px;
+  letter-spacing: 3px;
+}
+
+header p {
+  margin: 10px 0 0;
+  color: #d6c9aa;
+  font-size: 13px;
+  letter-spacing: 2px;
+}
+
+main {
   width: 100%;
-  max-width: 520px;
-  margin: 0 auto 24px;
+  max-width: 650px;
+  margin: 30px auto;
+  padding: 0 16px 40px;
+}
+
+.card {
   overflow: hidden;
+  margin-bottom: 28px;
   background: #17251a;
   border: 1px solid #9c8050;
-  border-radius: 16px;
+  border-radius: 15px;
   box-shadow: 0 8px 24px rgba(0,0,0,.35);
 }
 
-article.card img {
+.card img {
   display: block;
   width: 100%;
-  height: 210px;
+  height: 260px;
   object-fit: cover;
   object-position: center;
+  background: #253126;
 }
 
 .card-content {
-  padding: 17px 18px 20px;
+  padding: 20px 16px 22px;
   text-align: center;
 }
 
-.card-content h3 {
-  margin: 0 0 9px;
+.card h2 {
+  margin: 0 0 10px;
   color: #d9bd80;
-  font-size: 23px;
+  font-size: 25px;
   letter-spacing: 2px;
-  font-weight: 700;
 }
 
-.card-content p {
+.card p {
   margin: 0;
   color: #e4dccb;
-  font-size: 14px;
+  font-size: 15px;
   line-height: 1.6;
-  letter-spacing: .5px;
+}
+
+footer {
+  padding: 20px;
+  text-align: center;
+  color: #a99a78;
+  font-size: 12px;
+  border-top: 1px solid #9c8050;
 }
 
 @media (max-width: 400px) {
-  body {
-    padding: 18px 12px;
+  header h1 {
+    font-size: 27px;
   }
 
-  article.card img {
-    height: 175px;
+  .card img {
+    height: 220px;
   }
 
-  .card-content h3 {
-    font-size: 21px;
+  .card h2 {
+    font-size: 23px;
   }
 }
 </style>
+</head>
+
+<body>
+
+<header>
+  <h1>CALI CREAMING</h1>
+  <p>BOTANICAL COLLECTION</p>
+</header>
+
+<main>
+
+  <article class="card">
+    <img
+      src="https://s3-us-west-1.amazonaws.com/hopegrown/blog-images/_blogPrimary/trichomes-upclose-terpenes-cannabis-flower-hopegrown.jpeg"
+      alt="Macro fotografia botanica">
+    <div class="card-content">
+      <h2>WEED</h2>
+      <p>Flower Collection</p>
+    </div>
+  </article>
+
+  <article class="card">
+    <img
+      src="https://commons.wikimedia.org/wiki/Special:FilePath/Cannabis_sativa.jpg"
+      alt="Fotografia botanica">
+    <div class="card-content">
+      <h2>CALI WEED</h2>
+      <p>Premium Flower Collection</p>
+    </div>
+  </article>
+
+  <article class="card">
+    <img
+      src="https://upload.wikimedia.org/wikipedia/commons/c/ca/Haschich_Macrophoto.jpg"
+      alt="Fotografia macro di resina">
+    <div class="card-content">
+      <h2>HASH</h2>
+      <p>Frozen · Static · Dry</p>
+    </div>
+  </article>
+
+  <article class="card">
+    <img
+      src="https://www.wojoco.com/app/uploads/2023/01/WOJO-TheJuiceMan-MACRO.jpg"
+      alt="Fotografia macro di estratto">
+    <div class="card-content">
+      <h2>EXTRACTS</h2>
+      <p>Live Rosin</p>
+    </div>
+  </article>
+
+</main>
+
+<footer>
+  CALI CREAMING
+</footer>
+
+</body>
+</html>
