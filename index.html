@@ -11,6 +11,10 @@
   box-sizing: border-box;
 }
 
+html {
+  scroll-behavior: smooth;
+}
+
 body {
   margin: 0;
   background: #101810;
@@ -39,6 +43,28 @@ header p {
   letter-spacing: 2px;
 }
 
+nav {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px 20px;
+  padding: 17px 12px;
+  background: #101810;
+  border-bottom: 1px solid #9c8050;
+}
+
+nav a {
+  color: #d9bd80;
+  text-decoration: none;
+  font-size: 12px;
+  letter-spacing: 1.5px;
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: #fff0c5;
+}
+
 main {
   width: 100%;
   max-width: 650px;
@@ -53,6 +79,7 @@ main {
   border: 1px solid #9c8050;
   border-radius: 15px;
   box-shadow: 0 8px 24px rgba(0,0,0,.35);
+  scroll-margin-top: 20px;
 }
 
 .card img {
@@ -83,6 +110,28 @@ main {
   line-height: 1.6;
 }
 
+.about {
+  margin-top: 38px;
+  padding: 28px 20px;
+  text-align: center;
+  background: #17251a;
+  border: 1px solid #9c8050;
+  border-radius: 15px;
+  scroll-margin-top: 20px;
+}
+
+.about h2 {
+  margin: 0 0 14px;
+  color: #d9bd80;
+  letter-spacing: 2px;
+}
+
+.about p {
+  color: #e4dccb;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
 footer {
   padding: 20px;
   text-align: center;
@@ -94,6 +143,14 @@ footer {
 @media (max-width: 400px) {
   header h1 {
     font-size: 27px;
+  }
+
+  nav {
+    gap: 12px;
+  }
+
+  nav a {
+    font-size: 11px;
   }
 
   .card img {
@@ -109,14 +166,23 @@ footer {
 
 <body>
 
-<header>
+<header id="home">
   <h1>CALI CREAMING</h1>
   <p>BOTANICAL COLLECTION</p>
 </header>
 
+<nav>
+  <a href="#home">HOME</a>
+  <a href="#weed">WEED</a>
+  <a href="#cali-weed">CALI WEED</a>
+  <a href="#hash">HASH</a>
+  <a href="#extracts">EXTRACTS</a>
+  <a href="#about">ABOUT US</a>
+</nav>
+
 <main>
 
-  <article class="card">
+  <article class="card" id="weed">
     <img
       src="https://s3-us-west-1.amazonaws.com/hopegrown/blog-images/_blogPrimary/trichomes-upclose-terpenes-cannabis-flower-hopegrown.jpeg"
       alt="Macro fotografia botanica">
@@ -126,7 +192,7 @@ footer {
     </div>
   </article>
 
-  <article class="card">
+  <article class="card" id="cali-weed">
     <img
       src="https://commons.wikimedia.org/wiki/Special:FilePath/Cannabis_sativa.jpg"
       alt="Fotografia botanica">
@@ -136,7 +202,7 @@ footer {
     </div>
   </article>
 
-  <article class="card">
+  <article class="card" id="hash">
     <img
       src="https://upload.wikimedia.org/wikipedia/commons/c/ca/Haschich_Macrophoto.jpg"
       alt="Fotografia macro di resina">
@@ -146,7 +212,7 @@ footer {
     </div>
   </article>
 
-  <article class="card">
+  <article class="card" id="extracts">
     <img
       src="https://www.wojoco.com/app/uploads/2023/01/WOJO-TheJuiceMan-MACRO.jpg"
       alt="Fotografia macro di estratto">
@@ -155,6 +221,15 @@ footer {
       <p>Live Rosin</p>
     </div>
   </article>
+
+  <section class="about" id="about">
+    <h2>ABOUT US</h2>
+    <p>
+      Welcome to Cali Creaming.
+      A botanical collection inspired by quality,
+      design and attention to detail.
+    </p>
+  </section>
 
 </main>
 
